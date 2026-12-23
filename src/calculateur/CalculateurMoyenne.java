@@ -57,7 +57,7 @@ public class CalculateurMoyenne {
         double moyenne = somme / nombreNotes;
 
         System.out.println("--------------------------------");
-        System.out.println("Votre moyenne est : " + moyenne);
+        System.out.printf("Votre moyenne est : %.2f%n", moyenne);
         if (moyenne < 10) {
             System.out.println("Appréciation : Insuffisant");
         } else if (moyenne < 12) {
