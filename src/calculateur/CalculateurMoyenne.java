@@ -4,17 +4,66 @@
  */
 package calculateur;
 
+import java.util.Scanner;
 /**
  *
  * @author natha
  */
 public class CalculateurMoyenne {
 
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
-        // TODO code application logic here
+
+        Scanner scanner = new Scanner(System.in);
+
+        System.out.println("================================");
+        System.out.println("     CALCULATEUR DE MOYENNE");
+        System.out.println("================================");
+
+        
+    int nombreNotes;
+
+    do {
+        System.out.print("Combien de notes souhaitez-vous saisir ? ");
+        nombreNotes = scanner.nextInt();
+
+        if (nombreNotes <= 0) {
+            System.out.println("Erreur : vous devez saisir au moins une note.");
+        }
+
+    } while (nombreNotes <= 0);
+
+
+        double somme = 0;
+
+        
+        for (int i = 1; i <= nombreNotes; i++) {
+
+            double note;
+
+            do {
+                System.out.print("Entrez la note " + i + " (entre 0 et 20) : ");
+                note = scanner.nextDouble();
+
+                if (note < 0 || note > 20) {
+                    System.out.println("Erreur : la note doit être comprise entre 0 et 20.");
+                }
+
+            } while (note < 0 || note > 20);
+
+            somme += note;
+        }
+
+
+        double moyenne = somme / nombreNotes;
+
+        System.out.println("--------------------------------");
+        System.out.println("Votre moyenne est : " + moyenne);
+        System.out.println("--------------------------------");
+
+        scanner.close();
     }
-    
 }
+
+
+    
+
