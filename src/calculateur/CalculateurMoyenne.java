@@ -59,16 +59,18 @@ public class CalculateurMoyenne {
         System.out.println("--------------------------------");
         System.out.printf("Votre moyenne est : %.2f%n", moyenne);
         if (moyenne < 10) {
-            System.out.println("Appréciation : Insuffisant");
+            System.out.println("Appreciation : Insuffisant");
         } else if (moyenne < 12) {
-            System.out.println("Appréciation : Passable");
+            System.out.println("Appreciation : Passable");
         } else if (moyenne < 14) {
-            System.out.println("Appréciation : Assez bien");
+            System.out.println("Appreciation : Assez bien");
         } else if (moyenne < 16) {
-            System.out.println("Appréciation : Bien");
+            System.out.println("Appreciation : Bien");
         } else {
-            System.out.println("Appréciation : Très bien");
+            System.out.println("Appreciation : Très bien");
         }
+        System.out.println("Nombre de notes saisies : " + nombreNotes);
+        System.out.println("Merci d'avoir utilise notre calculateur !");
         System.out.println("--------------------------------");
 
         scanner.close();
